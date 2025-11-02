@@ -144,16 +144,4 @@ numpy>=1.23.0
 
 ---
 
-## 📞 Contact
-
-- **Email**: your-email@example.com
-- **GitHub**: github.com/your-username
-- **LinkedIn**: linkedin.com/in/your-profile
-
----
-
-**⭐ If you like this project, please give it a star!**
-
----
-
 *Project created as part of Data Science portfolio*
